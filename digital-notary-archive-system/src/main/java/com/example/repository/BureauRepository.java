@@ -1,5 +1,8 @@
-package com.example.digital_notary_archive_system;
+package com.example.repository;
 
+
+import com.example.digital_notary_archive_system.*;
+import com.example.repository.*;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import java.util.List;
