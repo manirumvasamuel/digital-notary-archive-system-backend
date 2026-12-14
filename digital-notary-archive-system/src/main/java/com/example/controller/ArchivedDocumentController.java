@@ -1,14 +1,19 @@
-package com.example.digital_notary_archive_system;
+package com.example.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import com.example.digital_notary_archive_system.ArchivedDocument;
+import com.example.service.ArchivedDocumentService;
+
 import java.util.List;
 import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/archived-documents")
+@CrossOrigin(origins = "http://localhost:5173")
 public class ArchivedDocumentController {
 
     @Autowired

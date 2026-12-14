@@ -1,15 +1,20 @@
-package com.example.digital_notary_archive_system;
+package com.example.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import com.example.digital_notary_archive_system.Bureau;
+import com.example.service.BureauService;
+
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/bureaus")
+@CrossOrigin(origins = "http://localhost:5173")
 public class BureauController {
 
     @Autowired
