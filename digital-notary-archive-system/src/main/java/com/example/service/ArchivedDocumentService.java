@@ -1,7 +1,15 @@
-package com.example.digital_notary_archive_system;
+package com.example.service;
+import com.example.digital_notary_archive_system.*;
+import com.example.repository.*;
 
+import com.example.digital_notary_archive_system.ArchivedDocument;
+import com.example.digital_notary_archive_system.Dossier;
+import com.example.digital_notary_archive_system.DossierStatus;
+import com.example.repository.ArchivedDocumentRepository;
+import com.example.repository.DossierRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;

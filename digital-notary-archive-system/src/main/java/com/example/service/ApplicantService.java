@@ -1,5 +1,6 @@
-package com.example.digital_notary_archive_system;
-
+package com.example.service;
+import com.example.digital_notary_archive_system.*;
+import com.example.repository.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.List;
